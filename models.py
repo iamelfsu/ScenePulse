@@ -10,7 +10,7 @@ class SceneHealth(str, Enum):
 @dataclass
 class Asset:
     id: int | None
-    scene_id: int
+    scene_id: int 
     name: str
     size_mb: int
     is_compressed: bool = False
@@ -36,7 +36,7 @@ class Scene:
 
     @property
     def usage_percent(self) -> float:
-        return (self.used_mb / self.budget_mb) * 100
+        return(self.used_mb / self.budget_mb) * 100
 
     @property
     def status(self) -> SceneHealth:
@@ -50,7 +50,7 @@ class Scene:
         return (self.used_mb + new_size_mb) - self.budget_mb
 
 class SceneStore(Protocol):
-    # Structural interface (Protocol) for Dependency Injection
+    #Dependency Injection için Yapısal Arayüz (Protocol)
     def get_all_scenes(self) -> list[Scene]: ...
     def get_scene_by_id(self, scene_id: int) -> Scene | None: ...
     def get_asset_by_id(self, asset_id: int) -> Asset | None: ...
@@ -64,3 +64,6 @@ class SceneStore(Protocol):
         category: str | None = None,
         min_mb: int | None = None,
     ) -> list[tuple[Asset, str]]: ...
+
+    
+    
