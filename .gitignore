@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+memory_report.json
+*.json
+.DS_Store
+.vscode/
