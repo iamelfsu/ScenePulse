@@ -28,7 +28,7 @@ As required by the official portfolio guidelines, this dedicated folder contains
 *   **`YAVUZ_SELİM_DİLMEN_2509051036_yavuzdilmen.md`**: Designed the PostgreSQL relational & `JSONB` schema (`schema.sql`), developed `repository.py` with `INNER JOIN` queries and atomic transactions, and integrated dynamic `JSONB` search.
 *   **`HİLAL_ONAY_2609011056_nyx78.md`**: Worked on developing the `argparse` CLI and `rich` terminal UI (`app.py`), implemented interactive `ALERT: VRAM GUARD` prompts, input validation guards, and the JSON report `export` feature.
 *   **`SEDANUR_BAYRAM_2509051037_sedabayram.md`**: Developed `models.py` by defining `Scene` and `Asset` dataclasses, `SceneHealth` enum, `@property` memory calculators, overflow business rules, and the `SceneStore` `Protocol`.-
-*   **`ELİF_SU_İLERİ_2305041041_iamelfsu.md`**: *   **`ELİF_SU_İLERİ_2305041041_iamelfsu.md`**: Co-developed the CLI workflows in `app.py`, built the database-free `unittest` suite (`test_logic.py`), verified overflow and compression edge cases, and structured repository configuration files (`.gitignore`, `requirements.txt`, `README.md`).
+*   **`ELİF_SU_İLERİ_2305041041_iamelfsu.md`**: Co-developed the CLI workflows in `app.py`, built the database-free `unittest` suite (`test_logic.py`), verified overflow and compression edge cases, and structured repository configuration files (`.gitignore`, `requirements.txt`, `README.md`).
 
 
 ---
